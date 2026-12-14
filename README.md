@@ -28,3 +28,9 @@ Bone names in some source files end in `_1` (`mixamorigHips_1`). Strip that befo
 `1.5.2FIX.exe` from this session is 405 MB, over GitHub's 100 MB file limit, so it is not in this repo.
 It does not contain the wardrobe loader or the refined mesh. The next installer must be built from
 `grok/apex-sim-coach-FIX` on apex-sim-coach.
+
+## Installer
+
+[Apex Career Sim 1.0.exe](https://github.com/truelemon26-byte/apex-career-sim/releases/download/v1.0/Apex-Career-Sim-1.0.exe)
+
+405 MB. GitHub blocks files over 100 MB inside the repo, so it is a release asset, not a committed file. It is already an NSIS archive, so compressing it further does not get it under that limit.
