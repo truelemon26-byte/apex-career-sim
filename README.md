@@ -25,6 +25,6 @@ Bone names in some source files end in `_1` (`mixamorigHips_1`). Strip that befo
 
 ## Installer
 
-The latest installer is [Apex Career Sim Beta 1.0.3](https://github.com/truelemon26-byte/apex-career-sim/releases/download/v1.0.3-beta/Apex-Career-Sim-Beta-1.0.3-Setup.exe).
+The latest installer is [Apex Career Sim Beta 1.0.4](https://github.com/truelemon26-byte/apex-career-sim/releases/download/v1.0.4-beta/Apex-Career-Sim-Beta-1.0.4-Setup.exe).
 
-It is 759193936 bytes. SHA-256: `3faf382bf3ed5bc13322520299d999595e332b0ac4e6589e7f5a3db0dc2c43c8`. Trust the signing certificate once with `Trust-Apex-Career-Sim-Cert.ps1` and `Apex-Career-Sim-CodeSign.cer` from the same release. Thumbprint `05448149586BD674C1CA40543C3D68AD5C317195`. GitHub blocks files over 100 MB inside the repo, so the installer is a release asset, not a committed file. Older installers stay on the [releases page](https://github.com/truelemon26-byte/apex-career-sim/releases). The app code is `truelemon26-byte/apex-sim-coach`, branch `cursor/beta-103-8f22`.
+It is 759195752 bytes. SHA-256: `2b0302553aef08259722f37657361409e3c3f90abe4c48a6a9f11af7c8e3b099`. Trust the signing certificate once with `Trust-Apex-Career-Sim-Cert.ps1` and `Apex-Career-Sim-CodeSign.cer` from the same release. Thumbprint `05448149586BD674C1CA40543C3D68AD5C317195`. GitHub blocks files over 100 MB inside the repo, so the installer is a release asset, not a committed file. Older installers stay on the [releases page](https://github.com/truelemon26-byte/apex-career-sim/releases). The app code is `truelemon26-byte/apex-sim-coach`, branch `cursor/beta-104-8f22`.
