@@ -25,6 +25,6 @@ Bone names in some source files end in `_1` (`mixamorigHips_1`). Strip that befo
 
 ## Installer
 
-The latest installer is [Apex Career Sim 1.5.32](https://github.com/truelemon26-byte/apex-career-sim/releases/download/v1.5.32/Apex-Career-Sim-1.5.32.exe).
+The latest installer is [Apex Career Sim 1.5.42](https://github.com/truelemon26-byte/apex-career-sim/releases/download/v1.5.42/Apex-Career-Sim-1.5.42.exe).
 
-It is about 408 MB. GitHub blocks files over 100 MB inside the repo, so it is a release asset on this repository, not a committed file. Older installers stay on the [releases page](https://github.com/truelemon26-byte/apex-career-sim/releases). The app code is `truelemon26-byte/apex-sim-coach`, branch `grok/apex-sim-coach-FIX`.
+It is 768992992 bytes. SHA-256: `cf76d8221e8bad8bc977a987ef211244db23b84068ba53764bd61ecaf967a1a3`. The signing certificate is new: trust it once with `Trust-Apex-Career-Sim-Cert.ps1` and `Apex-Career-Sim-CodeSign.cer` from the same release. Thumbprint `05448149586BD674C1CA40543C3D68AD5C317195`. GitHub blocks files over 100 MB inside the repo, so the installer is a release asset, not a committed file. Older installers stay on the [releases page](https://github.com/truelemon26-byte/apex-career-sim/releases). The app code is `truelemon26-byte/apex-sim-coach`, branch `cursor/release-1.5.42-8f22`.
